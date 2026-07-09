@@ -1,0 +1,8 @@
+﻿<article class="news-card">
+  <img class="news-card__image" [src]="image" [alt]="imageAlt || title" />
+  <div class="news-card__content">
+    <h2>{{ title }}</h2>
+    <p>{{ description }}</p>
+    <a class="news-card__button" [href]="link">Learn more</a>
+  </div>
+</article>
