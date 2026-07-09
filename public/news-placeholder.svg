@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title description">
+  <title id="title">News illustration</title>
+  <desc id="description">Abstract blue background with a newspaper icon</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#background)"/>
+  <circle cx="680" cy="80" r="130" fill="#fff" opacity=".1"/>
+  <circle cx="110" cy="390" r="180" fill="#fff" opacity=".08"/>
+  <g transform="translate(260 105)" fill="none" stroke="#fff" stroke-width="18" stroke-linejoin="round">
+    <rect width="280" height="240" rx="18" fill="#fff" fill-opacity=".12"/>
+    <rect x="35" y="40" width="90" height="75" rx="6" fill="#fff" stroke="none"/>
+    <path d="M155 50h90M155 82h90M35 150h210M35 190h210"/>
+  </g>
+</svg>
